@@ -2,7 +2,7 @@
 
 # Mail Server Lab: Postfix, Dovecot, Roundcube, dan SPF/DKIM/DMARC (Debian 12)
 
-Dokumentasi lab mail server di VirtualBox: DNS dengan BIND9, Postfix, Dovecot, Roundcube, TLS, SPF, DKIM, dan DMARC. Ini lab di lingkungan virtual untuk belajar, bukan konfigurasi produksi. Semua password di repo ini sudah diganti placeholder dan screenshot yang memuat password sudah disensor.
+Dokumentasi lab mail server di VirtualBox: DNS dengan BIND9, Postfix, Dovecot, Roundcube, TLS, SPF, DKIM, dan DMARC. Ini lab di lingkungan virtual untuk belajar, bukan konfigurasi produksi.
 
 ## Masalah yang disimulasikan
 

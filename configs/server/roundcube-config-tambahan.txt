@@ -1,0 +1,6 @@
+$config['db_dsnw'] = 'mysql://roundcube:GANTI_PASSWORD@localhost/roundcubemail';
+$config['imap_host'] = 'localhost:143';
+$config['smtp_host'] = 'localhost:25';
+$config['smtp_user'] = '';
+$config['smtp_pass'] = '';
+$config['mail_domain'] = 'gkn.co.id';

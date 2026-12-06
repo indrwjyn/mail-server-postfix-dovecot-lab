@@ -1,0 +1,15 @@
+# /etc/network/interfaces pada client-linux (Debian 12)
+# Baris `nameserver` lama (192.168.10.10 dan DNS ISP) dihapus dengan:
+#   sed -i '/^nameserver /d' /etc/network/interfaces
+source /etc/network/interfaces.d/*
+
+auto lo
+iface lo inet loopback
+
+allow-hotplug enp0s3
+iface enp0s3 inet dhcp
+iface enp0s3 inet6 auto
+
+auto enp0s8
+iface enp0s8 inet static
+    address 192.168.10.50/24

@@ -1,0 +1,9 @@
+# DebianOS (hostname client-pc, Debian 12 XFCE, NetworkManager)
+# Profil "Sambungan kabel 2" dipasang ke enp0s8 sebagai adapter lab:
+nmcli con mod "Sambungan kabel 2" connection.interface-name enp0s8 connection.autoconnect yes ipv4.method manual ipv4.addresses 192.168.10.60/24 ipv4.dns 192.168.10.25 ipv4.dns-priority -1 ipv4.never-default yes
+nmcli con up "Sambungan kabel 2"
+
+# Hasil yang diharapkan:
+#   enp0s3  10.0.2.15/24      (NAT, jalur internet)
+#   enp0s8  192.168.10.60/24  (Internal Network sinergi-lab)
+#   /etc/resolv.conf -> nameserver 192.168.10.25

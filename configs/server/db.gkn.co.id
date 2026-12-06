@@ -1,0 +1,16 @@
+$TTL    604800
+@       IN      SOA     ns1.gkn.co.id. admin.gkn.co.id. (
+                        2026120404
+                        604800
+                        86400
+                        2419200
+                        604800 )
+@       IN      NS      ns1.gkn.co.id.
+@       IN      MX      10 mail.gkn.co.id.
+ns1     IN      A       192.168.10.25
+mail    IN      A       192.168.10.25
+@       IN      TXT     "v=spf1 mx ip4:192.168.10.25 -all"
+mail._domainkey	IN	TXT	( "v=DKIM1; h=sha256; k=rsa; "
+	  "p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAoypYL/Znp8jypAG4vPApN7gMd2gDwbxoq/8HU3QUjcPJncMxvbMm9pB61Wj4p7rppCT8lyDafTcdYW41HiefQVqerlTekptcpSM4WrkPsRwnf9ON/dyVEyxbZikYr4SjG48r4ENXSnfxY0NJtR3IOUiC+nXcFFJQ1bxUyIygV1wGYXO63DzjgJ2Nu+lHnbGu3MvLT36KE7nnJb"
+	  "/1f83qluMgyByQZVGubaCrKKVEXeFSXgUHUBAxXSxVuehKBpd+jCatKqDXNdn1fWcfiadTwSeqFPJ8fEn4a9UbQ+K3VFuQy5s/qozJMZrigQvYa6T7QrZJB7Is7hbq0ic+4CWxUQIDAQAB" )  ; ----- DKIM key mail for gkn.co.id
+_dmarc  IN      TXT     "v=DMARC1; p=reject; rua=mailto:postmaster@gkn.co.id"

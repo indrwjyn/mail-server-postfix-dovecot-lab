@@ -1,0 +1,6 @@
+# Kunci privat, sertifikat, dan capture jaringan tidak boleh masuk repo
+*.key
+*.pem
+*.crt
+*.private
+*.pcap
